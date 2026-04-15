@@ -1,0 +1,44 @@
+/* Basic CSS file for Sprout & Grow website */
+
+body, html {
+    background-color: #EAFFF5;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+/* Center logo at the top of the page, make footer the same color and alignment*/
+header, footer {
+    background-color: #B48BFA;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
+/*Blend navigation bar with header and center links below*/
+ul {
+ list-style-type: none;
+ margin: 0;
+ padding: 0;
+ background-color: #B48BFA;
+ display: flex;
+ justify-content: center;
+}
+ul li{
+    float: left;
+}
+
+ul li a{
+    display: block;
+    color: #273F30;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+/*Wrap text to image to create uniform look*/
+
+
+/* Add specific styles for navigation, main content, images, etc. */
